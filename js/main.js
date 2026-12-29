@@ -6,7 +6,7 @@ import { skillCategories, education } from './data/skills.js';
 import { renderProjects } from './components/projects.js';
 import { renderExperience } from './components/experience.js';
 import { renderSkills } from './components/skills.js';
-import { initRadars } from './components/radar.js';
+import { initRadars, initCursorTrail } from './components/radar.js';
 import { initNavigation } from './navigation.js';
 import { initScrollAnimations } from './animations.js';
 
@@ -15,7 +15,7 @@ renderProjects(projects);
 renderExperience(experience);
 renderSkills(skillCategories, education);
 initRadars(profiles);
-
+initCursorTrail();
 initNavigation();
 initScrollAnimations();
 
