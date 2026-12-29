@@ -1,0 +1,86 @@
+body {background:radial-gradient(ellipse 52vw 660px at 81% 340px,#19352980,transparent),#101312}
+html {scroll-padding-top:95px}
+.header.wrap {height:86px}
+.signature {font-size:30px;font-weight:800;letter-spacing:-.08em}
+.signature b,.socials a:hover,.feature-links a:hover,.header [aria-current] {color:var(--lime)}
+.intro {display:grid;grid-template-columns:56% 42%;gap:2%;align-items:center;padding-block:clamp(48px,6vw,104px)}
+.open-role,.socials {display:flex;align-items:center;font-size:14px;font-weight:500;gap:12px}
+.open-role {color:#b4edc2;margin:0 0 30px}
+.open-role:before {content:"";width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px #7ffc9e15;margin-left:5px}
+.intro h1 {font:600 min(6.7vw,96px)/1 var(--font);letter-spacing:-.075em;margin:0}
+.intro em {display:block;font:italic 400 1.21em/.98 var(--serif);color:var(--lime);letter-spacing:-.035em}
+.role {font-size:clamp(21px,2vw,30px);letter-spacing:-.04em;font-weight:600;margin:26px 0 8px}
+.role span {color:var(--muted);font-weight:400}
+.about {max-width:510px;color:#b9c3bd;font-size:17px;margin:0 0 28px}
+.socials {margin-top:22px;gap:24px;color:#ced6cf}
+.portrait {position:relative;aspect-ratio:1;display:grid;place-items:center;color:var(--lime)}
+.portrait:before {content:"";position:absolute;inset:0;background:radial-gradient(#93ebb54a 1px, transparent 1.5px) center/16px 16px;mask-image:linear-gradient(130deg,black,transparent 46%,black)}
+.portrait img {width:82%;height:auto;aspect-ratio:1;object-fit:cover;filter:grayscale(1);border-radius:50%}
+.portrait svg {position:absolute;width:100%;overflow:visible}
+@media(prefers-reduced-motion:no-preference) {
+  .portrait svg {animation:orbit-in 1.2s ease-out}
+  @keyframes orbit-in {from {transform:rotate(12deg);opacity:0}}
+}
+#projets {padding-top:0}
+#projets .section-head {border-top:1px solid var(--line);padding-top:60px}
+.section-head h2 {font-size:clamp(42px,5vw,76px);letter-spacing:-.055em}
+.spotlight {display:grid;grid-template-columns:1fr 1fr;border:1px solid #375744;border-radius:16px;overflow:hidden;background:#171e1a;margin-bottom:30px}
+.cadence-art {background:linear-gradient(#06172715,#06172755),url(assets/brooklyn.jpg) center/cover;display:grid;place-items:center;padding:44px 20px}
+.dashboard {width:min(100%,355px);padding:7%;background:#101216f7;border-radius:22px;box-shadow:0 18px 56px #0006;color:white}
+.wordmark,.goal,.stat,.feature-links {display:flex;align-items:center;gap:10px}
+.wordmark {font-size:24px;font-weight:700;letter-spacing:-1px}
+.goal,.stat {font-size:14px;margin-top:18px}
+.dashboard strong {margin-left:auto;font-size:13px;font-weight:500;color:#d9e2e0}
+.goal strong {color:#87f4cf}
+.meter {margin:9px 0 22px;height:10px;background:linear-gradient(90deg,#61dcb9,#98f3cf 75%,#303736 75%);border-radius:10px}
+.stat {background:#212528;padding:12px;border-radius:12px;margin:8px 0}
+.stat img {width:25px}
+.feature-copy {padding:clamp(26px,3vw,54px);align-self:center;color:#c3cdc6}
+.feature-copy h3 {font-size:48px;line-height:1.15;letter-spacing:-.06em;margin:12px 0;color:white}
+.feature-copy .eyebrow {color:var(--lime);margin:0}
+.feature-links {margin-top:28px;gap:22px;font-size:15px;font-weight:600;flex-wrap:wrap}
+.feature-links a:first-child {color:#101312;background:var(--lime);padding:11px 17px;border-radius:10px}
+.expertise {display:grid;grid-template-columns:43% 1fr;gap:5%;align-items:center}
+.expertise .skill-row {grid-template-columns:40px 1fr;gap:8px}
+.expertise .skill-tech-list {grid-column:2}
+.expertise .skills-grid {min-width:0}
+@media(max-width:1100px){
+  .intro .hero-actions .hero-cta {min-width:0;width:auto;font-size:13px;gap:8px}
+  .intro .hero-cta__end {display:none}
+  .expertise {grid-template-columns:1fr;gap:32px}
+  .expertise .skill-profile {max-width:520px;width:100%;margin:auto}
+}
+@media(max-width:800px){
+  .intro,.spotlight {grid-template-columns:1fr}
+  .intro {padding-block:30px 48px;gap:20px;text-align:center}
+  .portrait {grid-row:1;width:min(56vw,270px);margin:auto}
+  .open-role,.socials,.intro .hero-actions {justify-content:center}
+  .open-role {margin-bottom:20px;font-size:13px}
+  .intro h1 {font-size:min(11.9vw,76px)}
+  .role {margin-top:19px}
+  .about {margin:0 auto 22px;font-size:15px}
+  .header.wrap {height:70px}
+  .header nav {gap:14px;font-size:13px}
+  .signature {font-size:24px}
+  .header nav a[href="#competences"] {display:none}
+  .cadence-art {padding:32px 15px}
+  .dashboard {padding:18px}
+  .stat,.stat strong {font-size:12px}
+  .feature-links {gap:14px;font-size:14px}
+  .intro .hero-actions .hero-cta {padding:12px 10px;justify-content:center;min-height:48px}
+}
+@media(max-width:520px){
+  .intro .hero-actions .hero-cta {flex:1;padding-inline:5px;letter-spacing:-.03em}
+  .intro .hero-cta__glyph,.intro .hero-cta__document {display:none}
+  .intro .hero-actions {gap:8px}
+  .header nav {gap:10px;font-size:12px}
+  .header .nav-contact {padding:6px 9px}
+  .expertise .skill-tech-list {grid-column:1/-1}
+  .feature-copy {padding:21px}
+}
+.linkedin-post iframe {width:min(100%,504px)}
+@media(max-width:760px){
+  .contact h2 {font-size:13vw;letter-spacing:-.05em}
+  .contact h2 .serif {letter-spacing:-.03em}
+  .contact-footer {flex-wrap:wrap}
+}

@@ -20,7 +20,7 @@ export const projects = [
   {
     "id": "replyzero",
     "title": "ReplyZero",
-    "context": "PROJET PERSONNEL · EN DÉVELOPPEMENT",
+    "context": "PROJET PERSONNEL · 1 500+ INSTALLATIONS",
     "description": "Aider les créateurs YouTube à retrouver les commentaires sans réponse et à suivre ceux qu’ils ont traités.",
     "tags": [
       "Extension Chrome",
@@ -29,7 +29,7 @@ export const projects = [
     ],
     "tagsLabel": "Fonctionnalités",
     "detailsLabel": "Le projet en détail",
-    "contribution": "Connexion Google, liste des commentaires sans réponse et marquage persistant des commentaires traités. Développement d’une offre freemium et préparation de la publication.",
+    "contribution": "Connexion Google, liste des commentaires sans réponse et marquage persistant des commentaires traités. Développement d’une offre freemium.",
     "link": {
       "url": "https://replyzero.eu",
       "label": "Voir le site de ReplyZero"

@@ -1,8 +1,8 @@
 export const experience = {
   "company": "Dedalus",
   "logo": "./assets/dedalus-logo.png",
-  "role": "Développeur en stage",
-  "location": "Lille · 6 mois",
+  "role": "Développeur full stack · Stage",
+  "location": "Lille · Juin – Déc. 2026",
   "tools": [
     [
       "JAVA",
@@ -17,7 +17,7 @@ export const experience = {
     "Faire évoluer un outil de gestion",
     "et de contrôle des accès."
   ],
-  "description": "Sur GESCO, je développe des fonctionnalités pour gérer les comptes clients et hébergeurs, croiser les données RH et faciliter la revue des accès.",
+  "description": "Sur GESCO, j’ai développé des fonctionnalités pour gérer les comptes clients et hébergeurs, croiser les données RH et faciliter la revue des accès.",
   "points": [
     {
       "title": "Des données qui se parlent",

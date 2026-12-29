@@ -3,27 +3,25 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111413">
-  <title>Abderrahmane El Hathout Portfolio</title>
-  <meta name="description" content="Développeur logiciel à Lille. Découvrez mes projets en backend, applications web, données et intelligence artificielle, et mon expérience chez Dedalus.">
+  <title>Abderrahmane El Hathout — Développeur full stack</title>
+  <meta name="description" content="Développeur logiciel. Découvrez mes projets en backend, applications web, données et intelligence artificielle, et mon expérience chez Dedalus.">
   <meta property="og:title" content="Abderrahmane El Hathout — Portfolio"><meta property="og:description" content="Du code. Du concret. Développement logiciel, backend, données et IA."><meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111413'/%3E%3Cpath d='M8 23L16 7l8 16M11 18h10' fill='none' stroke='%237ffc9e' stroke-width='3'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./tech-icons.css"><link rel="stylesheet" href="./hero-buttons.css"><script type="module" src="./js/main.js"></script>
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./tech-icons.css"><link rel="stylesheet" href="./hero-buttons.css"><link rel="stylesheet" href="./portfolio.css"><script type="module" src="./js/main.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="header wrap">
-  <div class="brand" aria-label="Abderrahmane El Hathout">
-    <span class="brand-name">Abderrahmane<br>El Hathout</span>
-  </div>
-  <nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a class="nav-contact" href="#contact">Discutons</a></nav>
+  <a class="signature" href="#accueil" aria-label="Abderrahmane El Hathout, accueil">A<span>EH</span><b>.</b></a>
+  <nav aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a class="nav-contact" href="#contact">Contact ↗</a></nav>
 </header>
 <main id="main">
-  <section class="hero wrap" id="accueil">
-    <div class="hero-copy">
-      <p class="hero-greeting">Bonjour, moi c’est</p>
-      <h1 id="hero-title" class="hero-name"><span>Abderrahmane</span> <span class="concrete">El Hathout</span></h1>
-      <p class="hero-personal">J’aime comprendre comment les choses fonctionnent, et découvrir jusqu’où je peux aller en les explorant.</p>
-      <p class="hero-description">De la conception des bases de données au déploiement, en passant par le backend et les interfaces, j’aime maîtriser chaque étape du développement logiciel. Je m’intéresse aussi aux domaines de la data et de l’intelligence artificielle.</p>
+  <section class="intro wrap" id="accueil">
+    <div class="intro-copy">
+      <p class="open-role">Disponible en CDI ou CDD</p>
+      <h1>Abderrahmane <em>El Hathout</em></h1>
+      <p class="role">Développeur full stack</p>
+      <p class="about">Je conçois des applications web, de la modélisation des données aux interfaces. Je travaille surtout avec Java, Spring Boot, Angular et React.</p>
       <div class="hero-actions">
         <a class="button hero-cta hero-cta--projects" href="#projets">
           <span class="hero-cta__glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
@@ -42,27 +40,59 @@
           </span>
         </a>
       </div>
-      <p class="availability">Mobile partout en France · Ouvert aux opportunités en CDI / CDD</p>
+      <div class="socials"><a href="https://github.com/MrReese2342">GitHub ↗</a><a href="https://www.linkedin.com/in/abderrahmane-el-hathout-607b0b350/">LinkedIn ↗</a></div>
     </div>
-    <section class="skill-profile" aria-labelledby="profile-title">
+    <div class="portrait">
+      <img src="./assets/portrait.png" alt="Abderrahmane El Hathout" width="506" height="512" fetchpriority="high">
+      <svg viewBox="0 0 500 500" aria-hidden="true">
+        <defs><mask id="behind"><rect x="-50" y="-50" width="600" height="600" fill="white"/><circle cx="250" cy="250" r="205" fill="black"/></mask></defs>
+        <g transform="rotate(-24 250 250)" stroke="currentColor" fill="none" stroke-width="1.6">
+          <ellipse cx="250" cy="250" rx="265" ry="89" mask="url(#behind)"/>
+          <path d="M-15 250a265 89 0 0 0 530 0"/>
+          <circle cx="113" cy="326" r="6" fill="currentColor"/>
+        </g>
+        <path id="spark" fill="currentColor" d="M404 27Q406 61 437 63Q406 65 404 99Q402 65 371 63Q402 61 404 27"/>
+        <use href="#spark" transform="translate(-66 84) scale(.37)"/>
+      </svg>
+    </div>
+  </section>
+  <section id="projets" class="projects wrap section" aria-labelledby="projects-title">
+    <div class="section-head"><div><p class="eyebrow section-label">01 — PORTFOLIO</p><h2 id="projects-title">Projets <span class="serif">sélectionnés.</span></h2></div></div>
+    <article class="spotlight">
+      <div class="cadence-art" aria-hidden="true">
+        <div class="dashboard">
+          <div class="wordmark"><img width="32" height="32" alt="" src="./assets/cadence.svg"> Cadence</div>
+          <div class="goal">Objectifs du jour <strong>75 %</strong></div>
+          <div class="meter"></div>
+          <div class="stat"><img src="./assets/books.png" alt=""> Lecture <strong>20 / 20 pages</strong></div>
+          <div class="stat"><img src="./assets/droplet.png" alt=""> Hydratation <strong>1,5 / 2 L</strong></div>
+          <div class="stat"><img src="./assets/running_shoe.png" alt=""> Marche <strong>5 000 / 10 000 pas</strong></div>
+        </div>
+      </div>
+      <div class="feature-copy">
+        <p class="eyebrow">PROJET PERSONNEL · EN LIGNE</p>
+        <h3>Cadence</h3>
+        <p>Lire 20 pages par jour, courir trois fois par semaine… Avec Cadence, chacun choisit ses habitudes, ses unités et ses objectifs, puis suit ses progrès et partage son bilan hebdomadaire.</p>
+        <p>J’ai développé l’interface bilingue et l’API REST, intégré la connexion Google et déployé l’application sur Render avec une base PostgreSQL sur Neon.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li></ul>
+        <div class="feature-links"><a href="https://webcadence.app">Essayer Cadence ↗</a><a href="https://github.com/MrReese2342/cadence">Code source ↗</a></div>
+      </div>
+    </article>
+    <div class="project-grid" id="project-grid"></div>
+    <noscript><p>Activez JavaScript pour afficher les fiches de Penpot AI Assistant, ReplyZero, BigDDMining et MathQuest. Mon CV et mes coordonnées restent accessibles sur cette page.</p></noscript>
+  </section>
+  <section class="experience section wrap" id="parcours" aria-labelledby="experience-title"><div class="section-head"><div><p class="eyebrow section-label">02 — PARCOURS</p><h2 id="experience-title">Expérience <span class="serif">professionnelle.</span></h2></div></div><div class="experience-content" id="experience-content"></div></section>
+  <section id="competences" class="skills section wrap" aria-labelledby="skills-title"><div class="section-head compact"><div><p class="eyebrow section-label">03 — MA BOÎTE À OUTILS</p><h2 id="skills-title">Mes <span class="serif">compétences.</span></h2></div></div><div class="expertise"><section class="skill-profile" aria-labelledby="profile-title">
       <div class="profile-top"><div><h2 id="profile-title">Mes points forts</h2></div></div>
-      <div class="profile-tabs" role="tablist" aria-label="Radars de compétences"><button type="button" role="tab" id="tab-domains" aria-controls="panel-domains" aria-selected="true" tabindex="0" data-chart="domains">Profil général</button><button type="button" role="tab" id="tab-stack" aria-controls="panel-stack" aria-selected="false" tabindex="-1" data-chart="stack">Ma Stack</button></div>
+      <div class="profile-tabs" role="tablist" aria-label="Radars de compétences"><button type="button" role="tab" id="tab-domains" aria-controls="panel-domains" aria-selected="true" tabindex="0" data-chart="domains">Profil général</button><button type="button" role="tab" id="tab-stack" aria-controls="panel-stack" aria-selected="false" tabindex="-1" data-chart="stack">Technologies</button></div>
       <div role="tabpanel" id="panel-domains" aria-labelledby="tab-domains" class="radar-panel"><div class="radar-stage" id="radar-domains"><p class="radar-fallback">Backend et fullstack sont mes axes principaux, complétés par le frontend, la data, l’IA et le DevOps.</p></div><div class="radar-insight" id="insight-domains"><span class="insight-label mono">AXES PRINCIPAUX</span><p>Backend &amp; fullstack</p><span>Des API à l’interface, avec Java, Spring Boot et Angular.</span></div></div>
       <div role="tabpanel" id="panel-stack" aria-labelledby="tab-stack" class="radar-panel" hidden><div class="radar-stage" id="radar-stack"><p class="radar-fallback">Java, Spring Boot, Angular, PostgreSQL et Docker constituent le cœur de ma stack.
 J’utilise également TypeScript, JavaScript, Python, React, FastAPI, Django, MySQL, SQL Server, MongoDB et Neo4j.</p></div><div class="radar-insight" id="insight-stack"><span class="insight-label mono">LE CŒUR DE MA STACK</span><p>Java · Spring Boot · Angular</p><span>Avec PostgreSQL et Docker, mes technologies les plus pratiquées.</span></div></div>
       <div class="profile-foot"><span>Repères relatifs, auto-évaluation</span></div>
     </section>
-  </section>
-  <div class="hero-foot wrap"><a href="#projets" class="scroll-cue">FAITES DÉFILER <span aria-hidden="true">↓</span></a><span>De l’idée à une application qui fonctionne.</span><a href="#projets" class="scroll-cue">FAITES DÉFILER <span aria-hidden="true">↓</span></a></div>
-  <section id="projets" class="projects wrap section" aria-labelledby="projects-title">
-    <div class="section-head"><div><p class="eyebrow section-label">01 — PROJETS SÉLECTIONNÉS</p><h2 id="projects-title">Des idées mises<br>en <span class="serif">pratique.</span></h2></div><p class="section-intro">Des projets personnels et collectifs.<br>À chaque fois, un problème concret à résoudre.</p></div>
-    <div class="project-grid" id="project-grid"></div>
-    <noscript><p>Activez JavaScript pour afficher les fiches de Penpot AI Assistant, ReplyZero, BigDDMining et MathQuest. Mon CV et mes coordonnées restent accessibles sur cette page.</p></noscript>
-  </section>
-  <section class="experience section wrap" id="parcours" aria-labelledby="experience-title"><div class="section-head"><div><p class="eyebrow section-label">02 — SUR LE TERRAIN</p><h2 id="experience-title">Du projet à<br>la <span class="serif">réalité.</span></h2></div><p class="section-intro">Construire, faire évoluer, fiabiliser.<br>Avec de vrais usages en face.</p></div><div class="experience-content" id="experience-content"></div></section>
-  <section class="skills section wrap" aria-labelledby="skills-title"><div class="section-head compact"><div><p class="eyebrow section-label">03 — MA BOÎTE À OUTILS</p><h2 id="skills-title">Les bonnes briques.<br>Le bon <span class="serif">assemblage.</span></h2></div></div><div class="skills-grid" id="skills-grid"></div><div class="education" id="education"></div></section>
-  <section id="contact" class="contact section wrap" aria-labelledby="contact-title"><p class="eyebrow section-label">04 — LA SUITE?</p><div class="contact-heading"><h2 id="contact-title">Construisons<br>quelque chose<br>de <span class="serif">bien<span class="period">.</span></span></h2><div class="contact-aside"><svg class="contact-mail-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p>Une opportunité, un projet<br>ou simplement un échange ?</p><a class="button primary" href="mailto:elhathout75@gmail.com">Me contacter <span class="button-icon" aria-hidden="true">+</span></a></div></div><a class="email-link" href="mailto:elhathout75@gmail.com">elhathout75@gmail.com</a><div class="contact-footer"><span>Lille, France · CDI / CDD</span><div><a href="https://github.com/MrReese2342" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/abderrahmane-el-hathout-607b0b350/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="./CV_Portfolio.pdf" download>Mon CV</a></div></div></section>
+  <div class="skills-grid" id="skills-grid"></div></div><div class="education" id="education"></div></section>
+  <section id="contact" class="contact section wrap" aria-labelledby="contact-title"><p class="eyebrow section-label">04 — CONTACT</p><div class="contact-heading"><h2 id="contact-title">Faisons<br><span class="serif">connaissance<span class="period">.</span></span></h2><div class="contact-aside"><svg class="contact-mail-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p>Une opportunité, un projet<br>ou simplement un échange ?</p><a class="button primary" href="mailto:elhathout75@gmail.com">Me contacter <span class="button-icon" aria-hidden="true">+</span></a></div></div><a class="email-link" href="mailto:elhathout75@gmail.com">elhathout75@gmail.com</a><div class="contact-footer"><span>Mobile partout en France</span><div><a href="https://github.com/MrReese2342" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/abderrahmane-el-hathout-607b0b350/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="./CV_Portfolio.pdf" download>Mon CV</a></div></div></section>
 </main>
-<footer class="footer wrap"><span>© 2026 Abderrahmane El Hathout</span><span class="mono">TOUJOURS EN CONSTRUCTION, ON S'ARRÊTE PAS</span></footer>
+<footer class="footer wrap"><span>© 2026 Abderrahmane El Hathout</span><span class="mono"><a href="#accueil">RETOUR EN HAUT ↑</a></span></footer>
 </body>
 </html>
